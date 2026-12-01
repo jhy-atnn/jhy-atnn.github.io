@@ -585,7 +585,7 @@
     --bs-gutter-y: clamp(.85rem, 1.7vw, 1.35rem);
 }
 
-.activities-grid > .col {
+.activities-grid>.col {
     display: flex;
 }
 
